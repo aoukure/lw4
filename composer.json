@@ -1,8 +1,7 @@
 {
   "autoload": {
     "psr-4": {
-      "Bank\\": "src/",
-      "User\\": "src/"
+      "App\\": "src/"
     }
   }
 }
